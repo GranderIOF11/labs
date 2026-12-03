@@ -1,0 +1,7 @@
+[
+  {"id": 1, "title": "Закат на мосту", "category": "пейзаж", "amount": 12, "completed": true},
+  {"id": 2, "title": "Портрет сестры", "category": "портрет", "amount": 8, "completed": false},
+  {"id": 3, "title": "Утро в поле", "category": "пейзаж", "amount": 15, "completed": true},
+  {"id": 4, "title": "Кошка на подоконнике", "category": "животные", "amount": 5, "completed": false},
+  {"id": 5, "title": "Городские огни", "category": "город", "amount": 20, "completed": true}
+]
